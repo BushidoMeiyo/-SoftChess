@@ -1,0 +1,11 @@
+OK GET /
+OK GET /deportistas
+OK GET /entrenadores
+OK GET /planes
+OK GET /asistencia
+OK GET /pagos
+OK GET /reportes
+OK matrícula HTTP y listado
+OK emisión y abono HTTP
+OK asistencia y reporte integrado: saldo 50.000, una asistencia
+OK render asistencia móvil 390 px, sin desbordamiento global

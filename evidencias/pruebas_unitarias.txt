@@ -1,0 +1,14 @@
+test_01_matricula (test_modelo.Pruebas.test_01_matricula) ... ok
+test_02_abono_y_mora (test_modelo.Pruebas.test_02_abono_y_mora) ... ok
+test_03_pago_total (test_modelo.Pruebas.test_03_pago_total) ... ok
+test_04_exceso (test_modelo.Pruebas.test_04_exceso) ... ok
+test_05_cambio_plan (test_modelo.Pruebas.test_05_cambio_plan) ... ok
+test_06_asistencia_reporte (test_modelo.Pruebas.test_06_asistencia_reporte) ... ok
+test_07_duplicado (test_modelo.Pruebas.test_07_duplicado) ... ok
+test_08_inactivo (test_modelo.Pruebas.test_08_inactivo) ... ok
+test_09_persistencia (test_modelo.Pruebas.test_09_persistencia) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.179s
+
+OK
